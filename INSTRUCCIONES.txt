@@ -1,0 +1,26 @@
+HALCÓN PUBLICER - CÓMO CREAR LOS PROGRAMAS
+Necesitas una computadora con Windows 10 u 11 e internet (solo para crear).
+
+PREPARAR (una sola vez)
+1. Entra a nodejs.org, descarga la versión LTS e instálala con "Siguiente" en todo.
+2. Para Android: entra a developer.android.com/studio, instala Android Studio,
+   ábrelo una vez y acepta la instalación estándar.
+3. Descomprime este ZIP en C:\halcon (clic derecho > Extraer todo).
+
+WINDOWS
+4. Doble clic en 1-crear-windows.bat. Si Windows avisa, elige
+   "Más información" > "Ejecutar de todas formas". Espera varios minutos.
+5. En la carpeta "salida" quedan el instalador (dice Setup) y la versión portátil.
+
+ANDROID
+6. Doble clic en 2-preparar-android.bat. Se abre Android Studio.
+7. Espera a que termine la barra de carga de abajo (la primera vez tarda).
+8. Menú Build > Build App Bundle(s) / APK(s) > Build APK(s).
+9. Clic en "locate" en el aviso. El archivo es app-debug.apk.
+10. Pásalo al celular, ábrelo y permite "instalar apps desconocidas".
+
+NOTAS
+- app-debug.apk sirve para probar. Para Play Store se necesita una versión firmada.
+- Android usa el ícono genérico. Para cambiarlo: clic derecho en la carpeta "res"
+  > New > Image Asset y elige icono.png.
+- Windows puede mostrar "editor desconocido" porque el programa no está firmado.
